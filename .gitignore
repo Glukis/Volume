@@ -1,0 +1,49 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# IDE directories
+.vscode/
+.vs/
+.idea/
+.claude/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.dylib
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Windows specific
+Thumbs.db
+Desktop.ini
